@@ -1,0 +1,32 @@
+table, th, td, caption{
+    border-bottom: 1px solid black;
+    border-collapse: collapse;
+}
+
+table{
+    margin: auto;
+    width: 100%;
+}
+article{
+    padding: 10px;
+}
+
+td{
+    text-align: right;
+}
+
+thead th{
+    background-color: rgb(209, 196, 253);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+thead, th{
+    text-align: left;
+}
+
+caption{
+    padding: 10px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
